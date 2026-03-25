@@ -1,0 +1,21 @@
+{
+  "name": "shorturl-send-email",
+  "version": "1.0.0",
+  "description": "Kafka consumer for sending ShortUrl emails",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "kafkajs": "^2.2.4",
+    "nodemailer": "^6.9.8",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "nodemon": "^3.0.2",
+    "typescript": "^5.4.0"
+  }
+}
